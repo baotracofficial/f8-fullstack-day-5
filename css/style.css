@@ -60,6 +60,11 @@ body {
     color: #000;
 }
 
+.nav .nav-list li > a:active {
+    background-color: #24386e;
+    color: #fff;
+}
+
 .content {
     background-color: #fff;
     min-height: 100vh;
@@ -259,7 +264,8 @@ body {
     content: "\25B2"
 }
 
-.sub-menu > ul > li a::before {
+.nav .nav-list > li > a::before,
+.nav .nav-list .sub-menu > ul > li > a::before {
     content: "\2022";
     padding-right: 10px;
 }
@@ -272,7 +278,7 @@ body {
     border-bottom: 1px solid #ffffff2b;
 }
 
-.nav .nav-list > li:not(:first-child) > a {
+.nav .nav-list > li:not(:first-child) {
     border-left: 1px solid #ffffff2b;
 }
 /*== END MENU ENHANCED ==*/
